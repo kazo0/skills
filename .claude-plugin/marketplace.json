@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kazo0-skills",
+  "description": "Agent skills by Steve Bilogan.",
+  "owner": {
+    "name": "Steve Bilogan",
+    "url": "https://github.com/kazo0"
+  },
+  "plugins": [
+    {
+      "name": "deep-pr-review",
+      "description": "Deep, evidence-backed review of one PR or a stack of PRs: independent reviewers, build and test each head, reproduce every blocker against a base-branch control, then post pending reviews with inline comments.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/deep-pr-review"],
+      "version": "1.0.0",
+      "author": { "name": "Steve Bilogan", "url": "https://github.com/kazo0" },
+      "homepage": "https://github.com/kazo0/skills",
+      "repository": "https://github.com/kazo0/skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["code-review", "pull-request", "github", "review", "verification"]
+    }
+  ]
+}
