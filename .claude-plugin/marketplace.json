@@ -13,7 +13,6 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/deep-pr-review"],
-      "version": "1.0.0",
       "author": { "name": "Steve Bilogan", "url": "https://github.com/kazo0" },
       "homepage": "https://github.com/kazo0/skills",
       "repository": "https://github.com/kazo0/skills",
